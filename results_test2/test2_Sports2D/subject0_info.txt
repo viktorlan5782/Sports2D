@@ -1,0 +1,8 @@
+Sports2D subject metadata
+Subject label: subject0
+Source video: E:\6_Exo_Coding\Sports2D\test2.mp4
+Height: 1.85 m
+Mass: 72.0 kg
+Config: E:\6_Exo_Coding\Sports2D\Config_test2.toml
+View: right (manual)
+Note: Not Usain Bolt. Height/mass inherited from user correction on 2026-12-06.
