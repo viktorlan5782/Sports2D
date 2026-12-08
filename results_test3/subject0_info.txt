@@ -1,0 +1,11 @@
+Sports2D subject metadata
+Subject label: subject0
+Source video: D:\onedrive\OneDrive - The Hong Kong Polytechnic University\桌面\349e36cfed67f9dd77a4d1b237f8195f_raw.mp4
+Activity: pull-ups
+Height: 1.74 m
+Mass: 63.8 kg
+Config: E:/6_Exo_Coding/900_Sports2D/Config_test3.toml
+Analysis video: test3_crop.mp4 (crop x=650:1200, y=0:900 of test3.mp4, to isolate target)
+View: right (same as test2 config)
+Selection: largest_size, time_range 0-29 s (central pull-up target; later frames excluded due to tracker drift)
+Note: test3 series, independent results folder. Single-person mode (nb_persons_to_detect=1) to isolate the pull-up target from spectators.
