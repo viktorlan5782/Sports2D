@@ -1,0 +1,55 @@
+
+
+---------------------------------------------------------------------
+Processing test4.mp4
+On Thursday 10. December 2026, 13:03:49
+---------------------------------------------------------------------
+  0%|          | 0/201 [00:00<?, ?it/s]
+Estimating pose...
+Using model HALPE_26 for Body_with_feet pose estimation in balanced mode.
+No valid CUDA, ROCM, or MPS installation found: using OpenVINO backend with CPU. Does not work on macOS for RTMO models.
+Using cpu device with openvino backend.
+Persons detection is run every 4 frames (pose estimation is run at every frame).
+Tracking is done with sports2d. Match_by keypoints, predict_displacement True, max_distance 250, min_iou 0.2, max_unseen_time 1.0.
+1 person is analyzed. Person ordering method is largest_size.
+keypoint_likelihood_threshold=0.3, average_likelihood_threshold=0.5, keypoint_number_threshold=0.3
+Skipping right wrist angle computation because at least one of the following keypoints is not provided by the pose estimation model: ['RElbow', 'RWrist', 'RIndex'].
+Skipping left wrist angle computation because at least one of the following keypoints is not provided by the pose estimation model: ['LElbow', 'LIndex', 'LWrist'].
+
+Processing video stream...
+  0%|          | 1/201 [00:14<48:53, 14.67s/it]  1%|▏         | 3/201 [00:14<12:40,  3.84s/it]  2%|▏         | 5/201 [00:14<06:17,  1.92s/it]  4%|▍         | 9/201 [00:15<02:35,  1.23it/s]  6%|▌         | 12/201 [00:15<01:36,  1.97it/s]  7%|▋         | 15/201 [00:15<01:04,  2.86it/s]  8%|▊         | 17/201 [00:15<00:51,  3.58it/s] 10%|▉         | 20/201 [00:15<00:35,  5.14it/s] 11%|█▏        | 23/201 [00:15<00:26,  6.66it/s] 12%|█▏        | 25/201 [00:16<00:22,  7.68it/s] 14%|█▍        | 29/201 [00:16<00:16, 10.34it/s] 16%|█▋        | 33/201 [00:16<00:12, 12.99it/s] 18%|█▊        | 37/201 [00:16<00:10, 14.92it/s] 20%|██        | 41/201 [00:16<00:09, 16.25it/s] 22%|██▏       | 45/201 [00:17<00:08, 17.48it/s] 24%|██▍       | 49/201 [00:17<00:07, 19.52it/s] 26%|██▋       | 53/201 [00:17<00:07, 19.59it/s] 28%|██▊       | 57/201 [00:17<00:07, 19.83it/s] 30%|███       | 61/201 [00:17<00:06, 20.33it/s] 32%|███▏      | 65/201 [00:17<00:06, 20.98it/s] 34%|███▍      | 68/201 [00:18<00:05, 22.24it/s] 35%|███▌      | 71/201 [00:18<00:06, 18.60it/s] 37%|███▋      | 74/201 [00:18<00:07, 16.50it/s] 38%|███▊      | 77/201 [00:18<00:07, 15.75it/s] 40%|████      | 81/201 [00:18<00:06, 18.15it/s] 42%|████▏     | 85/201 [00:19<00:06, 17.54it/s] 43%|████▎     | 87/201 [00:19<00:07, 15.21it/s] 44%|████▍     | 89/201 [00:19<00:09, 11.39it/s] 45%|████▌     | 91/201 [00:19<00:10, 10.00it/s] 46%|████▋     | 93/201 [00:20<00:11,  9.37it/s] 48%|████▊     | 96/201 [00:20<00:08, 11.83it/s] 49%|████▉     | 98/201 [00:20<00:11,  9.05it/s] 50%|████▉     | 100/201 [00:21<00:12,  8.13it/s] 50%|█████     | 101/201 [00:21<00:12,  7.81it/s] 51%|█████     | 103/201 [00:21<00:10,  9.22it/s] 52%|█████▏    | 105/201 [00:21<00:11,  8.69it/s] 53%|█████▎    | 107/201 [00:21<00:10,  9.36it/s] 54%|█████▍    | 109/201 [00:22<00:10,  8.86it/s] 55%|█████▌    | 111/201 [00:22<00:08, 10.57it/s] 56%|█████▌    | 113/201 [00:22<00:10,  8.45it/s] 57%|█████▋    | 115/201 [00:22<00:11,  7.38it/s] 58%|█████▊    | 116/201 [00:22<00:11,  7.38it/s] 58%|█████▊    | 117/201 [00:23<00:13,  6.34it/s] 59%|█████▊    | 118/201 [00:23<00:13,  6.23it/s] 59%|█████▉    | 119/201 [00:23<00:12,  6.51it/s] 60%|█████▉    | 120/201 [00:23<00:11,  6.80it/s] 60%|██████    | 121/201 [00:23<00:15,  5.28it/s] 61%|██████    | 122/201 [00:24<00:15,  5.16it/s] 61%|██████    | 123/201 [00:24<00:15,  4.94it/s] 62%|██████▏   | 124/201 [00:24<00:15,  4.84it/s] 62%|██████▏   | 125/201 [00:24<00:19,  3.82it/s] 63%|██████▎   | 126/201 [00:25<00:20,  3.73it/s] 63%|██████▎   | 127/201 [00:25<00:20,  3.70it/s] 64%|██████▎   | 128/201 [00:25<00:19,  3.68it/s] 64%|██████▍   | 129/201 [00:26<00:19,  3.65it/s] 65%|██████▍   | 130/201 [00:26<00:17,  3.98it/s] 65%|██████▌   | 131/201 [00:26<00:16,  4.16it/s] 66%|██████▌   | 132/201 [00:26<00:16,  4.25it/s] 66%|██████▌   | 133/201 [00:26<00:14,  4.72it/s] 67%|██████▋   | 135/201 [00:26<00:09,  7.25it/s] 68%|██████▊   | 137/201 [00:27<00:08,  7.49it/s] 69%|██████▉   | 139/201 [00:27<00:06,  9.16it/s] 70%|███████   | 141/201 [00:27<00:07,  8.40it/s] 71%|███████   | 142/201 [00:27<00:07,  8.28it/s] 71%|███████   | 143/201 [00:27<00:07,  8.20it/s] 72%|███████▏  | 144/201 [00:28<00:06,  8.43it/s] 72%|███████▏  | 145/201 [00:28<00:07,  7.28it/s] 73%|███████▎  | 146/201 [00:28<00:07,  7.28it/s] 73%|███████▎  | 147/201 [00:28<00:07,  7.42it/s] 74%|███████▎  | 148/201 [00:28<00:06,  7.65it/s] 74%|███████▍  | 149/201 [00:28<00:08,  6.15it/s] 75%|███████▍  | 150/201 [00:28<00:08,  6.35it/s] 75%|███████▌  | 151/201 [00:29<00:07,  6.73it/s] 76%|███████▌  | 152/201 [00:29<00:06,  7.06it/s] 76%|███████▌  | 153/201 [00:29<00:07,  6.27it/s] 77%|███████▋  | 155/201 [00:29<00:06,  7.43it/s] 78%|███████▊  | 157/201 [00:29<00:05,  7.81it/s] 79%|███████▉  | 159/201 [00:30<00:04,  9.41it/s] 80%|████████  | 161/201 [00:30<00:04,  9.79it/s] 81%|████████  | 163/201 [00:30<00:03, 11.56it/s] 82%|████████▏ | 165/201 [00:30<00:03, 11.50it/s] 83%|████████▎ | 167/201 [00:30<00:02, 13.19it/s] 84%|████████▍ | 169/201 [00:30<00:02, 12.72it/s] 86%|████████▌ | 172/201 [00:30<00:01, 15.58it/s] 87%|████████▋ | 174/201 [00:31<00:01, 14.29it/s] 88%|████████▊ | 177/201 [00:31<00:01, 15.23it/s] 90%|█████████ | 181/201 [00:31<00:01, 16.50it/s] 92%|█████████▏| 185/201 [00:31<00:00, 18.87it/s] 94%|█████████▍| 189/201 [00:31<00:00, 19.89it/s] 96%|█████████▌| 193/201 [00:31<00:00, 19.66it/s] 98%|█████████▊| 197/201 [00:32<00:00, 20.84it/s]100%|██████████| 201/201 [00:32<00:00, 20.86it/s]100%|██████████| 201/201 [00:32<00:00,  6.21it/s]
+Video processing completed.
+Reordered persons: IDs of persons [2] become [0].
+
+Post-processing pose:
+- Person 0: Interpolating missing sequences if they are smaller than 100 frames. Large gaps filled with last_value.
+Rejecting outliers with a Hampel filter.
+Filtering with Butterworth filter, 4th order, 6 Hz.
+Pose in pixels saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_px_person00.trc.
+
+Converting pose to meters:
+Converting from pixels to meters using a person height of 1.74 in meters (manual input), and of 391.80 in pixels (calculated).
+Perspective effects corrected using a camera-to-person distance of 10.00 m (obtained from a manual input).
+Camera horizon: -2.77°, corrected using gait kinematics.
+Floor level: 994.11 px (from the top of the image), gait starting at 0.00 px in the right direction for the first person. Corrected using gait kinematics.
+
+Calibration saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_calib.toml.
+- Person 0: Seen from the right.
+Pose plots (m) saved in E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_graphs.
+Pose in meters saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_m_person00.trc. Also saved in c3d format.
+
+Post-processing angles (without inverse kinematics):
+- Person 0: Interpolating missing sequences if they are smaller than 100 frames. Large gaps filled with last_value.
+Rejecting outliers with a Hampel filter.
+Filtering with Butterworth filter, 4th order, 6 Hz.
+Correcting segment angles by removing the -2.77° floor angle.
+Angles saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_angles_person00.mot.
+Pose plots (m) saved in E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_graphs.
+
+Saving images of processed pose and angles:
+Processed video saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D.mp4.
+Processed images saved to E:\6_Exo_Coding\900_Sports2D\results_test4\test4_Sports2D\test4_Sports2D_img.
+
+Processing test4.mp4 took 52.93 s.
+load C:\Users\viktor\.cache\rtmlib\hub\checkpoints\yolox_m_8xb8-300e_humanart-c2c7a14a.onnx with openvino backend
+load C:\Users\viktor\.cache\rtmlib\hub\checkpoints\rtmpose-m_simcc-body7_pt-body7-halpe26_700e-256x192-4d3e73dd_20230605.onnx with openvino backend

@@ -1,0 +1,9 @@
+Sports2D subject metadata
+Subject label: subject0
+Source video: D:\onedrive\OneDrive - The Hong Kong Polytechnic University\桌面\66af73df5c0c38c624b9963c1a3b798d.mp4
+Activity: running / sprinting
+Height: 1.74 m (inherited from test3; NOT verified for this subject)
+Mass: 63.8 kg (inherited from test3; only used for IK/kinetics)
+Config: E:/6_Exo_Coding/900_Sports2D/Config_test4.toml
+View: frontal-to-rear (portrait video, 720x1280, 201 frames @ 23.93 fps)
+Note: test4 series, independent results folder. Single-person mode (largest_size), full video, no crop needed.
